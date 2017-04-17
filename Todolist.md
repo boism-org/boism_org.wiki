@@ -8,5 +8,7 @@
 * 申请证书，部署https
 
 入slack群以后，输入
+```
 /terra find todo
+```
 把自己加到Todolist pick 里
