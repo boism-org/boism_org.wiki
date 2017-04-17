@@ -9,6 +9,6 @@
 
 入slack群以后，输入
 ```
-/terra find todo
+/tettra find todo
 ```
 把自己加到Todolist pick 里
